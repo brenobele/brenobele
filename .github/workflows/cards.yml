@@ -1,4 +1,4 @@
-# README cards: github-cool-readme, copia privada em brenobele/cool-readme-cards
+# README cards: https://github.com/pedrocatalao/github-cool-readme
 name: Update README cards
 
 on:
@@ -15,7 +15,7 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
-      - uses: brenobele/cool-readme-cards@0052bac4cc68359cdbb4a3b7c65c9498d18cb5dd # commit revisado em 30/11/2026
+      - uses: pedrocatalao/github-cool-readme@0052bac4cc68359cdbb4a3b7c65c9498d18cb5dd # commit revisado em 30/11/2026
         with:
           token: ${{ secrets.CARDS_TOKEN }}
           output: ${{ runner.temp }}/cards
